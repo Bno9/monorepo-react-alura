@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+
+# Local environment and machine-specific files
+.env*
+!.env.example
+*.local
+.DS_Store
+
+# Logs and test output
+*.log
+coverage/
+test-results/
+playwright-report/
